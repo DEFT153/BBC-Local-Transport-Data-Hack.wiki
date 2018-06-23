@@ -16,8 +16,9 @@ API location: http://www.travelinedata.org.uk
 **Elgin Roadworks**  
 Roadworks and streetworks, diversions, closures, winter gritting routes, live congestion, incidents and accidents, information from traffic cameras and signs across England, where local authorities are clients.  
 
-API location details: https://www.elgin.org.uk/data-services/data-apis  
 Roadworks.org map interface: https://roadworks.org/
+API location details: https://www.elgin.org.uk/data-services/data-apis  
+
 
 ## Road Safety
 **RoadSafetyAnalysis (RSA) Open Data** Agilysis  
