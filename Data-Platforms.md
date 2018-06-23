@@ -1,14 +1,16 @@
 Data platforms
 # BBC-Local-Transport-Data-Hack
-## Data Platforms and technical support available: 
+## Data Platforms
 ### National coverage
-**TransportAPI** 
+#### Public Transport
+**TransportAPI**  
+
 Public Transport live departure and arrivals, fares, timetables, journey planning, tweet mapping and performance indicators for all of the UK
 
 API location: https://developer.transportapi.com/. 
 Education and research access point through Future Cities Catapult: https://www.transportapi.com/blog/2017/09/fcc-service/
  
-**Traveline **
+**Traveline**  
 Bus, coach, tram and Light rail timetables, live departures, transport operator codes, school term dates. All England, most of UK. 
 
 API location: http://www.travelinedata.org.uk 
