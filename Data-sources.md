@@ -9,4 +9,11 @@ Shapefiles, Way-ID’s, OS codes, CIPFA codes, place and road names
 Roads, footways, cycleways, bridges, streetlights, cycle stands, cameras, sensors, bus stops, lines and signs, charging points, parking locations
 
 **Useful for:** Routing/navigation, asset management, value and budgeting of works, ensuring the network meets demands of all users  
-**Sources:** Condition and some assets: Highways Authorities; Geometry and some assets: OpenStreetMap; GeoPlace National Street Gazetteer and OS MasterMap
+**Sources:** Condition and some assets: Highways Authorities; Geometry and some assets: OpenStreetMap; GeoPlace National Street Gazetteer and OS MasterMap  
+
+## Controlling use of, and restrictions on the network, temporary and permanent  
+Traffic Regulation Orders (Traffic Management Orders in London) e.g. HGV route restrictions, parking restrictions, road closures, bus lanes, 20mph zones, speed limits  
+**Useful for:** Journey planning, satnavs, ITS applications and CAVs, traffic modelling and planning  
+**Sources:** Highways authorities 
+
+
