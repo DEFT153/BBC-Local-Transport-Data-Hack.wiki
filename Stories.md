@@ -16,6 +16,6 @@ Data sources: [Public Transport](https://github.com/DEFT153/BBC-Local-Transport-
 related stories in industry media: search for 'bus decline' on Transport Network: https://www.transport-network.co.uk/search/?q=bus+decline#
 
 # Others
-David Ottewell, mode split in cities, using data 2011 Census data, 1 May 2018: https://twitter.com/davidottewell/status/991329960399863808
+David Ottewell, Commuting by mode: major cities in England and Wales, using data 2011 Census data, 1 May 2018: https://twitter.com/davidottewell/status/991329960399863808
 
-San Francisco article exploring role of city authorities in coordinating new transport solutions: https://www-govtech-com.cdn.ampproject.org/c/www.govtech.com/products/San-Francisco-Will-be-Ready-for-the-Next-Transportation-Startup-Craze.html?AMP 
+San Francisco will be ready for the next transportation startup craze, article exploring role of city authorities in coordinating new transport solutions: https://www-govtech-com.cdn.ampproject.org/c/www.govtech.com/products/San-Francisco-Will-be-Ready-for-the-Next-Transportation-Startup-Craze.html?AMP 
