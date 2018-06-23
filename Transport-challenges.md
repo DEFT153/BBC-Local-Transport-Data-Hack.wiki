@@ -12,5 +12,5 @@ Relevant data sources:
 
 related stories in industry media
 * search for 'air quality' on Transport Network: https://www.transport-network.co.uk/search/?q=air+quality#
-* search for 'air quality' on Transport Network: https://www.transport-network.co.uk/search/?q=pollution+charge#
+* search for 'pollution charge' on Transport Network: https://www.transport-network.co.uk/search/?q=pollution+charge#
 
