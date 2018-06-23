@@ -38,7 +38,7 @@ Real time local traffic data, including congestion, parking, and road sign messa
 
 API and resource location: https://onetransport.io 
 
-**OpenDataSoft**
+**OpenDataSoft**  
 Data publishing and sharing platform that makes data explorable and reusable via APIs
 
 OpenDataBristol: https://opendata.bristol.gov.uk/pages/homepage/
