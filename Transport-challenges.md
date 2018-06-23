@@ -1,4 +1,8 @@
-## Pollution charging
+## Pollution charging  
+The challenge:
+* Air Pollution a big public health issue
+* diesel fumes
+* Clean Air Zones in UK cities
 Relevant data sources:  
 [Air Quality](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-sources#air-quality)  
 [Counting, Measuring and Monitoring Traffic Speed, Density and Flow](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-sources#counting-measuring-and-monitoring-traffic-speed-density-and-flow-vehicles-cyclists-pedestrians-assisted-users)  
