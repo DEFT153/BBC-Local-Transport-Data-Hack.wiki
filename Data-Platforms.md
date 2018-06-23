@@ -32,7 +32,7 @@ CrashMap uses data collected by the police about road traffic crashes occurring 
 Resource location: http://www.crashmap.co.uk/
 
 # Services with consistent tools and interface, but as yet no unified source providing national coverage:
-## Counting, measuring and monitoring traffic speed, density and flow (vehicles, cyclists, pedestrians, assisted users)
+## [Counting, measuring and monitoring traffic speed, density and flow (vehicles, cyclists, pedestrians, assisted users)](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-sources#counting-measuring-and-monitoring-traffic-speed-density-and-flow-vehicles-cyclists-pedestrians-assisted-users)
 **oneTransport**  
 Real time local traffic data, including congestion, parking, and road sign messages
 
@@ -59,7 +59,7 @@ Bus time reliability
 
 Resource location: http://www.realjourneytime.co.uk/
 
-## Counting, measuring and monitoring traffic speed, density and flow (vehicles, cyclists, pedestrians, assisted users)
+## [Counting, measuring and monitoring traffic speed, density and flow (vehicles, cyclists, pedestrians, assisted users)](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-sources#counting-measuring-and-monitoring-traffic-speed-density-and-flow-vehicles-cyclists-pedestrians-assisted-users)
 **Birmingham in Real Time**   
 Traffic congestion data gathered together from Birmingham City Council's SCOOT loop detectors embedded in the road
 
