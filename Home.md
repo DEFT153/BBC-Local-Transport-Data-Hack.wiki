@@ -20,4 +20,4 @@ For the hack on 28 June, we have technical support available for a selection of 
 * Birmingham in Real Time
 * Birmingham bus journey planner
 
-We also have transport data expertise available in the room, who can assist with the other data platforms
+There is also more general transport expertise available, who will be able to assist with nvaigating other data platforms
