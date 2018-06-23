@@ -10,7 +10,9 @@ Relevant data sources:
 * [Parking, Fuelling and Charging](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-sources#parking-fuelling-and-charging--off-street--on-street-for-cars-hgvs-bikeshare-docking-seating) -charges for certain types of vehicles  
 * [Geographic, administrative and accounting data](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-sources#geographic-administrative-and-accounting-data) -applies in certain local authority areas  
 
-related stories in industry media
+related stories in industry media:
 * search for 'air quality' on Transport Network: https://www.transport-network.co.uk/search/?q=air+quality#
 * search for 'pollution charge' on Transport Network: https://www.transport-network.co.uk/search/?q=pollution+charge#
+
+related stories in local/regional media:
 
