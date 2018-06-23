@@ -8,5 +8,5 @@ Shapefiles, Way-ID’s, OS codes, CIPFA codes, place and road names
 ## Physical highway network: geometry, inventory and condition
 Roads, footways, cycleways, bridges, streetlights, cycle stands, cameras, sensors, bus stops, lines and signs, charging points, parking locations
 
-**Useful for:** Routing/navigation, asset management, value and budgeting of works, ensuring the network meets demands of all users
+**Useful for:** Routing/navigation, asset management, value and budgeting of works, ensuring the network meets demands of all users  
 **Sources:** Condition and some assets: Highways Authorities; Geometry and some assets: OpenStreetMap; GeoPlace National Street Gazetteer and OS MasterMap
