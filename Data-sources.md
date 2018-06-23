@@ -26,6 +26,6 @@ Street works, Road works, Diversions, Gritting routes
 ## Major works: spoil + containment locations + routes for infrastructure e.g. Crossrail, HS2, large housing developments
 Construction design and management plans
   
-**Useful for:** Saves lives, reduces trauma, makes better use of healthcare resources Better management and coordination of capacity, incidents, works - network resilience
+**Useful for:** Saves lives, reduces trauma, makes better use of healthcare resources Better management and coordination of capacity, incidents, works - network resilience  
 **Sources:** Construction works data
 
