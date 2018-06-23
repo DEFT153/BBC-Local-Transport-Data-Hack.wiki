@@ -30,6 +30,6 @@ Construction design and management plans
 **Sources:** Construction works data
 
 ## Counting, measuring and monitoring traffic speed, density and flow (vehicles, cyclists, pedestrians, assisted users)  
-UTMC, ANPR, CCTV, MAC address harvesting, bluetooth / WiFi sniffing, movement monitoring, count surveys  
+Urban Traffic Monitoring Control (UTMC), Automatic Number Plate Recognition (ANPR), CCTV, MAC address harvesting, bluetooth / WiFi sniffing, movement monitoring, count surveys  
 **Useful for:** Journey planning Reducing congestion and emissions, improving air quality Better management and coordination  
 **Sources:**Local authorities, mobile network operators; CAVs; companies with: satnav, ride hailing, app, vehicle tracking data; crowd-sourced data; freight/logistics companies
