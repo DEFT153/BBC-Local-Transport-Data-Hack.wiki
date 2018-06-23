@@ -48,7 +48,7 @@ West Midlands Data Discovery Centre: https://datadiscoverycenter.opendatasoft.co
 # Regional services 
 ## Public Transport
 **Transport for West Midlands (TfWM) API**  
-All public transport related data including stops, times, fares, swift card, etc) Glyn Simpson. 
+All public transport related data including stops, times, fares, ticketing, swift card etc 
 
 API location: https://api-portal.tfwm.org.uk
 
