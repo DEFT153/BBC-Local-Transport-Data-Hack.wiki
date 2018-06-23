@@ -4,7 +4,9 @@ This wiki provides contextual information for data sources and platforms of rele
 * their geographic scope and consistency
 * the data sources they provide
 
-The types of local transport data sources are [listed here](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-sources), and for each the typical uses and sources are identified. 
+Data sources [listed here](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-sources), provide convenient categories for highways and transport data. 
+
+Stories list the work already delivered by the BBC Shared Data Unit on transport issues, together with links to data sources, and relevant stories in the industry media
 
 For the hack on 28 June, we have technical support available for a selection of the data platforms:
 * Transport for West Midlands API
