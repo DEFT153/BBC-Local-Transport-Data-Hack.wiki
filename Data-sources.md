@@ -64,4 +64,5 @@ National:
 [Traveline](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-platforms#traveline) 
 
 Regional:   
-[Transport for West Midlands (TfWM)API](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-platforms#transport-for-west-midlands-tfwm-api)
+[Transport for West Midlands (TfWM)API](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-platforms#transport-for-west-midlands-tfwm-api)  
+[Birmingham Bus Real Journey Times](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-platforms#birmingham-bus-journey-times) (R+D development)
