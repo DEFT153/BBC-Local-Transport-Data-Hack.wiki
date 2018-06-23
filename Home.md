@@ -10,7 +10,7 @@ The stories summarises the published work on local transport by the BBC Shared D
 
 **[Data sources](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-sources)**, provide convenient categories for making sense of local highways and transport data. 
 
-**[Stories ](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Stories)**list the news items already delivered by the BBC Shared Data Unit on transport issues, together with links to relevant data sources, and related stories in the industry media
+**[Stories](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Stories)**list the news items already delivered by the BBC Shared Data Unit on transport issues, together with links to relevant data sources, and related stories in the industry media
 
 For the hack on 28 June, we have technical support available for a selection of the data platforms:
 * Transport for West Midlands API
