@@ -4,4 +4,4 @@ This wiki provides contextual information for data sources and platforms of rele
 * their geographic scope and consistency
 * the data sources they provide
 
-Data sources 
+The types of local transport data sources are[listed here](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-sources), and for each the typical uses and sources are identified. 
