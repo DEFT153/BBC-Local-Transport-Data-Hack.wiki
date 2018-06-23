@@ -1,4 +1,8 @@
-This wiki provides contextual information for data sources and platforms of relevance to local transport, building on the work by Nic Cary and Teresa Jolley published in Local Transport Today in June 2018. [Read the article here](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/blob/master/LTT749-platforms-to-help-manage-the-transport-data-explosion-june-2018.pdf) 
+This wiki provides contextual information for data sources, data platforms and published stories of relevance to local transport.  
+
+The data sources and platforms builds on the work by Nic Cary and Teresa Jolley published in Local Transport Today in June 2018. [Read the article here](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/blob/master/LTT749-platforms-to-help-manage-the-transport-data-explosion-june-2018.pdf) 
+
+The stories summarises the published work on local transport by the BBC Shared Data Unit.
 
 [Data platforms](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-platforms) are grouped according to:
 * their geographic scope and consistency
