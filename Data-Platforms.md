@@ -16,7 +16,7 @@ Bus, coach, tram and Light rail timetables, live departures, transport operator 
 API location: http://www.travelinedata.org.uk 
 
 **Elgin Roadworks** 
-Roadworks, live incidents, and traffic management (road closures, diversions etc) across England
+roadworks and streetworks, diversions, closures, winter gritting routes, live congestion, incidents and accidents, information from traffic cameras and signs across England, where local authorities are clients.
 
 API location: https://www.elgin.org.uk/data-services/data-apis
 
