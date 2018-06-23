@@ -17,4 +17,10 @@ Traffic Regulation Orders (Traffic Management Orders in London) e.g. HGV route r
 **Useful for:** Journey planning, satnavs, ITS applications and CAVs, traffic modelling and planning  
 **Sources:** Highways authorities 
 
+## Managing disruptions and access to use of the network; Accidents, incidents, impact of major events
+Street works, Road works, Diversions, Gritting routes
+
+**Useful for:** Helps planning, routing, congestion management, air quality, saves time, makes better use of limited resources. Saves lives, reduces trauma, makes better use of healthcare resources  
+**Sources:** Highways authorities. Separately held. Mostly presented through Roadworks.org free map view
+
 
