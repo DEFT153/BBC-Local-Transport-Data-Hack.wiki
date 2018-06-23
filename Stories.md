@@ -3,3 +3,7 @@ Headline: **Thousands of miles of UK roads in poor condition**
 Main story: https://www.bbc.co.uk/news/uk-england-43407167   
 Shared Data Unit repository: https://github.com/BBC-Data-Unit/road-conditions  
 Data Sources: [Physical Highway Network, geometry, inventory and condition](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-sources#physical-highway-network-geometry-inventory-and-condition)
+
+related stories in industry media:
+search for 'road condition' on Transport Network: https://www.transport-network.co.uk/search/?q=road+condition#
+ 
