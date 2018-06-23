@@ -16,10 +16,10 @@ Data sources: [Public Transport](https://github.com/DEFT153/BBC-Local-Transport-
 related stories in industry media: search for 'bus decline' on Transport Network: https://www.transport-network.co.uk/search/?q=bus+decline#
 
 # Others
-Headline: Commuting by mode: major cities in England and Wales, using data 2011 Census data, 1 May 2018
+Headline: **Commuting by mode: major cities in England and Wales**, using data 2011 Census data, 1 May 2018
 Main story: https://twitter.com/davidottewell/status/991329960399863808
 by David Ottewell
 
-Headline: **San Francisco will be ready for the next transportation startup craze**
+Headline: **San Francisco will be ready for the next transportation startup craze**  
 Story: exploring role of city authorities in coordinating new transport solutions: 
 link: https://www-govtech-com.cdn.ampproject.org/c/www.govtech.com/products/San-Francisco-Will-be-Ready-for-the-Next-Transportation-Startup-Craze.html?AMP 
