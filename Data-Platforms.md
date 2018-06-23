@@ -20,16 +20,17 @@ API location details: https://www.elgin.org.uk/data-services/data-apis
 Roadworks.org map interface: https://roadworks.org/
 
 ## Road Safety
-**RoadSafetyAnalysis Open Data** Agilysis  
-Road Safety  
+**RoadSafetyAnalysis (RSA) Open Data** Agilysis  
+RSA OpenData is the brand new and free version of Mast Online which is being made available to the public. It allows easy access to road safety collision data anywhere in England, Scotland and Wales through a web browser  
 
 Resource location: http://roadsafetyanalysis.org/portfolio-item/rsaopendata/ 
 
 **CrashMap**: 
+CrashMap uses data collected by the police about road traffic crashes occurring on British roads where someone is injured which is then compiled in to an easy to use format showing each incident on a map. This data is approved by the National Statistics Authority and reported on by the Department for Transport each year. Northern Ireland data is not provided proactively and has been obtained through an FoI request. Incidents are plotted to within 10 metres of their location and as such, can sometimes appear to be off the carriageway when zoomed in very closely.  
 
 Resource location: http://www.crashmap.co.uk/
 
-# Services with consistent tools and interface, but not national coverage in data yet
+# Services with consistent tools and interface, but as yet no unified source providing national coverage:
 ## Counting, measuring and monitoring traffic speed, density and flow (vehicles, cyclists, pedestrians, assisted users)
 **oneTransport**  
 Real time local traffic data, including congestion, parking, and road sign messages
