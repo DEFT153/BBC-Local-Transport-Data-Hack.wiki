@@ -26,7 +26,7 @@ RSA OpenData is the brand new and free version of Mast Online which is being mad
 
 Resource location: http://roadsafetyanalysis.org/portfolio-item/rsaopendata/ 
 
-### CrashMap: 
+### CrashMap 
 CrashMap uses data collected by the police about road traffic crashes occurring on British roads where someone is injured which is then compiled in to an easy to use format showing each incident on a map. This data is approved by the National Statistics Authority and reported on by the Department for Transport each year. Northern Ireland data is not provided proactively and has been obtained through an FoI request. Incidents are plotted to within 10 metres of their location and as such, can sometimes appear to be off the carriageway when zoomed in very closely.  
 
 Resource location: http://www.crashmap.co.uk/
