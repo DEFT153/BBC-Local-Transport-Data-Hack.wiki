@@ -7,7 +7,7 @@ Data Sources: [Physical Highway Network, geometry, inventory and condition](http
 related stories in industry media:
 search for 'road condition' on Transport Network: https://www.transport-network.co.uk/search/?q=road+condition#
 
-# Bus use decline, 16 February 2018:
+# Bus use decline, 16 February 2018
 Headline: **Britain's bus coverage hits 28 year low**  
 Main story: https://www.bbc.co.uk/news/uk-england-42749973  
 Shared Data Unit Github repository: 
