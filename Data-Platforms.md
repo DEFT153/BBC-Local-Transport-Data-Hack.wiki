@@ -8,19 +8,21 @@ API location: https://developer.transportapi.com/.
 Education and research access point through Future Cities Catapult: https://www.transportapi.com/blog/2017/09/fcc-service/  
 
 
-**Traveline**  
+**Traveline**    
 Bus, coach, tram and Light rail timetables, live departures, transport operator codes, school term dates. All England, most of UK. 
 
 API location: http://www.travelinedata.org.uk  
  
 ## Disruption, access and use of the network
-**Elgin Roadworks** 
+**Elgin Roadworks**  
+ 
 roadworks and streetworks, diversions, closures, winter gritting routes, live congestion, incidents and accidents, information from traffic cameras and signs across England, where local authorities are clients.
 
 API location: https://www.elgin.org.uk/data-services/data-apis  
 
 ## Road Safety
-**RoadSafetyAnalysis Open Data** Richard Owen, Agilysis
+**RoadSafetyAnalysis Open Data** Agilysis  
+
 Road Safety
 
 Resource location: http://roadsafetyanalysis.org/portfolio-item/rsaopendata/ 
@@ -32,6 +34,7 @@ Resource location: http://www.crashmap.co.uk/
 # Services with consistent tools and interface, but not national coverage in data yet
 ## Counting, measuring and monitoring traffic speed, density and flow (vehicles, cyclists, pedestrians, assisted users)
 **oneTransport**
+
 real time local traffic data, including congestion, parking, and road sign messages
 
 API and resource location: https://onetransport.io 
@@ -46,6 +49,7 @@ West Midlands Data Discovery Centre: https://datadiscoverycenter.opendatasoft.co
 # Regional services 
 ## Public Transport
 **Transport for West Midlands (TfWM) API** 
+
 all public transport related data including stops, times, fares, swift card, etc) Glyn Simpson. 
 
 API location: https://api-portal.tfwm.org.uk
