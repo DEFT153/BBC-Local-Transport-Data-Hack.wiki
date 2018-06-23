@@ -1,8 +1,5 @@
-Data platforms
-# BBC-Local-Transport-Data-Hack
-## Data Platforms
-### National coverage
-#### Public Transport
+# National coverage
+## Public Transport
 **TransportAPI**  
 
 Public Transport live departure and arrivals, fares, timetables, journey planning, tweet mapping and performance indicators for all of the UK
