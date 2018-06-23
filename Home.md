@@ -8,7 +8,7 @@ The stories summarises the published work on local transport by the BBC Shared D
 * their geographic scope and consistency
 * the data sources they provide
 
-[Data sources](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-sources), provide convenient categories for highways and transport data. 
+[Data sources](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-sources), provide convenient categories for making sense of local highways and transport data. 
 
 [Stories ](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Stories)list the news items already delivered by the BBC Shared Data Unit on transport issues, together with links to relevant data sources, and related stories in the industry media
 
