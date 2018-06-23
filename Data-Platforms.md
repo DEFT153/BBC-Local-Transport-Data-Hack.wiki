@@ -46,14 +46,14 @@ West Midlands Data Discovery Centre: https://datadiscoverycenter.opendatasoft.co
 
 
 # Regional services 
-## Public Transport
+## [Public Transport](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-sources#planning-purchasing-routing-licensing-and-controlling-public-transport-and-licensed-providers-operating-on-the-network)
 **Transport for West Midlands (TfWM) API**  
 All public transport related data including stops, times, fares, ticketing, swift card etc 
 
 API location: https://api-portal.tfwm.org.uk
 
 # Local R+D platforms supported by TfWM and Birmingham City Council
-## Public Transport
+## [Public Transport](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-sources#planning-purchasing-routing-licensing-and-controlling-public-transport-and-licensed-providers-operating-on-the-network)
 **Birmingham Bus Journey Times**  
 Bus time reliability
 
