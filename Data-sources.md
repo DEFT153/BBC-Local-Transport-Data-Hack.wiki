@@ -13,6 +13,7 @@ Roads, footways, cycleways, bridges, streetlights, cycle stands, cameras, sensor
 
 ## Controlling use of, and restrictions on the network, temporary and permanent  
 Traffic Regulation Orders (Traffic Management Orders in London) e.g. HGV route restrictions, parking restrictions, road closures, bus lanes, 20mph zones, speed limits  
+  
 **Useful for:** Journey planning, satnavs, ITS applications and CAVs, traffic modelling and planning  
 **Sources:** Highways authorities 
 
