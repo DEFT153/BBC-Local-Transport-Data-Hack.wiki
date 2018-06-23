@@ -57,6 +57,6 @@ Killed and Seriously Injured, ‘Stats 19’, Crashmap
 Rail, bus and coach data: fares, timetables, routes and stops, real time movements and locations, Licensedtaxi and coach drivers and operators / other providers
     
 **Useful for:** Journey planning, modal shift Public safety Transport planning and modelling  
-**Sources:** DfT NaPTAN stops, Traveline timetables and routes Fares: rail companies and some bus companies. Stops, and bus routes, timetables: open. Rail fares: open. Bus fares: closed
+**Sources:** DfT NaPTAN stops, Traveline timetables and routes Fares: rail companies and some bus companies. Stops, and bus routes, timetables: open. Rail fares: open. Bus fares: closed  
 **Platforms**
 [TransportAPI](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-platforms#transportapi)
