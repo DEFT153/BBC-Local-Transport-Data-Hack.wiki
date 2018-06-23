@@ -14,8 +14,7 @@ API location: http://www.travelinedata.org.uk
  
 ## Disruption, access and use of the network
 **Elgin Roadworks**  
- 
-roadworks and streetworks, diversions, closures, winter gritting routes, live congestion, incidents and accidents, information from traffic cameras and signs across England, where local authorities are clients.  
+Roadworks and streetworks, diversions, closures, winter gritting routes, live congestion, incidents and accidents, information from traffic cameras and signs across England, where local authorities are clients.  
 
 API location: https://www.elgin.org.uk/data-services/data-apis  
 
@@ -31,9 +30,8 @@ Resource location: http://www.crashmap.co.uk/
 
 # Services with consistent tools and interface, but not national coverage in data yet
 ## Counting, measuring and monitoring traffic speed, density and flow (vehicles, cyclists, pedestrians, assisted users)
-**oneTransport**
-
-real time local traffic data, including congestion, parking, and road sign messages
+**oneTransport**  
+Real time local traffic data, including congestion, parking, and road sign messages
 
 API and resource location: https://onetransport.io 
 
@@ -46,24 +44,21 @@ West Midlands Data Discovery Centre: https://datadiscoverycenter.opendatasoft.co
 
 # Regional services 
 ## Public Transport
-**Transport for West Midlands (TfWM) API** 
-
-all public transport related data including stops, times, fares, swift card, etc) Glyn Simpson. 
+**Transport for West Midlands (TfWM) API**  
+All public transport related data including stops, times, fares, swift card, etc) Glyn Simpson. 
 
 API location: https://api-portal.tfwm.org.uk
 
 # Local R+D platforms supported by TfWM and Birmingham City Council
 ## Public Transport
-**Birmingham Bus Journey Times** 
-
-bus time reliability
+**Birmingham Bus Journey Times**  
+Bus time reliability
 
 Resource location: http://www.realjourneytime.co.uk/
 
 ## Counting, measuring and monitoring traffic speed, density and flow (vehicles, cyclists, pedestrians, assisted users)
-**Birmingham in Real Time** 
-
-traffic congestion  
+**Birmingham in Real Time**   
+Traffic congestion data gathered together from Birmingham City Council's SCOOT loop detectors embedded in the road
 
 API location: http://birt.ddns.net/
 
