@@ -10,5 +10,6 @@ search for 'road condition' on Transport Network: https://www.transport-network.
 # Bus use decline, 16 February 2018
 Headline: **Britain's bus coverage hits 28 year low**  
 Main story: https://www.bbc.co.uk/news/uk-england-42749973  
-Shared Data Unit Github repository: 
+Shared Data Unit Github repository: https://github.com/BBC-Data-Unit/buses-lost
+Data sources: 
  
