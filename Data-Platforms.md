@@ -1,7 +1,6 @@
 # National coverage
 ## Public Transport
 **TransportAPI**  
-
 Public Transport live departure and arrivals, fares, timetables, journey planning, tweet mapping and performance indicators for all of the UK
 
 API location: https://developer.transportapi.com/.   
@@ -16,14 +15,13 @@ API location: http://www.travelinedata.org.uk
 ## Disruption, access and use of the network
 **Elgin Roadworks**  
  
-roadworks and streetworks, diversions, closures, winter gritting routes, live congestion, incidents and accidents, information from traffic cameras and signs across England, where local authorities are clients.
+roadworks and streetworks, diversions, closures, winter gritting routes, live congestion, incidents and accidents, information from traffic cameras and signs across England, where local authorities are clients.  
 
 API location: https://www.elgin.org.uk/data-services/data-apis  
 
 ## Road Safety
 **RoadSafetyAnalysis Open Data** Agilysis  
-
-Road Safety
+Road Safety  
 
 Resource location: http://roadsafetyanalysis.org/portfolio-item/rsaopendata/ 
 
