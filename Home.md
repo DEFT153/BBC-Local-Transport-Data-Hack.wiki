@@ -4,7 +4,7 @@ This wiki provides contextual information for data sources and platforms of rele
 * their geographic scope and consistency
 * the data sources they provide
 
-Data sources [listed here](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-sources), provide convenient categories for highways and transport data. 
+[Data sources](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-sources), provide convenient categories for highways and transport data. 
 
 [Stories ](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Stories)list the news items already delivered by the BBC Shared Data Unit on transport issues, together with links to data sources, and relevant stories in the industry media
 
