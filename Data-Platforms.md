@@ -4,18 +4,21 @@
 
 Public Transport live departure and arrivals, fares, timetables, journey planning, tweet mapping and performance indicators for all of the UK
 
-API location: https://developer.transportapi.com/. 
-Education and research access point through Future Cities Catapult: https://www.transportapi.com/blog/2017/09/fcc-service/
- 
+API location: https://developer.transportapi.com/.   
+Education and research access point through Future Cities Catapult: https://www.transportapi.com/blog/2017/09/fcc-service/  
+
+
 **Traveline**  
 Bus, coach, tram and Light rail timetables, live departures, transport operator codes, school term dates. All England, most of UK. 
 
-API location: http://www.travelinedata.org.uk 
+API location: http://www.travelinedata.org.uk  
+ 
 
 **Elgin Roadworks** 
 roadworks and streetworks, diversions, closures, winter gritting routes, live congestion, incidents and accidents, information from traffic cameras and signs across England, where local authorities are clients.
 
-API location: https://www.elgin.org.uk/data-services/data-apis
+API location: https://www.elgin.org.uk/data-services/data-apis  
+
 
 **RoadSafetyAnalysis Open Data** Richard Owen, Agilysis
 Road Safety
