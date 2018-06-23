@@ -53,12 +53,14 @@ API location: https://api-portal.tfwm.org.uk
 # Local R+D platforms supported by TfWM and Birmingham City Council
 ## Public Transport
 **Birmingham Bus Journey Times** 
-bus time reliability:
+
+bus time reliability
 
 Resource location: http://www.realjourneytime.co.uk/
 
 ## Counting, measuring and monitoring traffic speed, density and flow (vehicles, cyclists, pedestrians, assisted users)
 **Birmingham in Real Time** 
+
 traffic congestion  
 
 API location: http://birt.ddns.net/
