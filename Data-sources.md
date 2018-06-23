@@ -23,4 +23,9 @@ Street works, Road works, Diversions, Gritting routes
 **Useful for:** Helps planning, routing, congestion management, air quality, saves time, makes better use of limited resources. Saves lives, reduces trauma, makes better use of healthcare resources  
 **Sources:** Highways authorities. Separately held. Mostly presented through Roadworks.org free map view
 
+## Major works: spoil + containment locations + routes for infrastructure e.g. Crossrail, HS2, large housing developments
+Construction design and management plans
+  
+**Useful for:** Saves lives, reduces trauma, makes better use of healthcare resources Better management and coordination of capacity, incidents, works - network resilience
+**Sources:** Construction works data
 
