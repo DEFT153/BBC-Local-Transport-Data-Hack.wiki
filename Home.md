@@ -5,3 +5,13 @@ This wiki provides contextual information for data sources and platforms of rele
 * the data sources they provide
 
 The types of local transport data sources are [listed here](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-sources), and for each the typical uses and sources are identified. 
+
+For the hack on 28 June, we have technical support available for a selection of the data platforms:
+* Transport for West Midlands API
+* oneTransport
+* OpenDataSoft
+* RoadSafetyAnalysis Open Data
+* Birmingham in Real Time
+* Birmingham bus journey planner
+
+We also have transport data expertise available in the room, who can assist with the other data platforms
