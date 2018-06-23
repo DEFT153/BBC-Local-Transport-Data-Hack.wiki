@@ -13,13 +13,13 @@ Bus, coach, tram and Light rail timetables, live departures, transport operator 
 
 API location: http://www.travelinedata.org.uk  
  
-
+## Disruption, access and use of the network
 **Elgin Roadworks** 
 roadworks and streetworks, diversions, closures, winter gritting routes, live congestion, incidents and accidents, information from traffic cameras and signs across England, where local authorities are clients.
 
 API location: https://www.elgin.org.uk/data-services/data-apis  
 
-
+## Road Safety
 **RoadSafetyAnalysis Open Data** Richard Owen, Agilysis
 Road Safety
 
@@ -29,9 +29,20 @@ Resource location: http://roadsafetyanalysis.org/portfolio-item/rsaopendata/
 
 Resource location: http://www.crashmap.co.uk/
 
-### Services with consistent tools and interface, but not national coverage in data yet:
-oneTransport, (real time local traffic data, including congestion, parking, and road sign messages) Steven Hollis and Justin Tisbury: https://onetransport.io 
-OpenDataSoft, OpenDataBristol: https://opendata.bristol.gov.uk/pages/homepage/, and West Midlands Data Discovery Centre: https://datadiscoverycenter.opendatasoft.com/pages/homepage/
+# Services with consistent tools and interface, but not national coverage in data yet
+## Counting, measuring and monitoring traffic speed, density and flow (vehicles, cyclists, pedestrians, assisted users)
+**oneTransport**
+real time local traffic data, including congestion, parking, and road sign messages
+
+API and resourece location: https://onetransport.io 
+
+**OpenDataSoft**
+
+OpenDataBristol: https://opendata.bristol.gov.uk/pages/homepage/
+
+West Midlands Data Discovery Centre: https://datadiscoverycenter.opendatasoft.com/pages/homepage/
+
+
 ### Regional services 
 Transport for West Midlands (TfWM) API (all public transport related data including stops, times, fares, swift card, etc) Glyn Simpson. https://api-portal.tfwm.org.uk
 ### Local R+D platforms supported by TfWM and Birmingham City Council
