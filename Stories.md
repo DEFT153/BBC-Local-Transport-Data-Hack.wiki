@@ -16,7 +16,7 @@ Data sources: [Public Transport](https://github.com/DEFT153/BBC-Local-Transport-
 related stories in industry media: search for 'bus decline' on Transport Network: https://www.transport-network.co.uk/search/?q=bus+decline#
 
 # Others
-Headline: **Commuting by mode: major cities in England and Wales**, using data 2011 Census data, 1 May 2018
+Headline: **Commuting by mode: major cities in England and Wales**, using data 2011 Census data, 1 May 2018  
 Main story: https://twitter.com/davidottewell/status/991329960399863808
 by David Ottewell
 
