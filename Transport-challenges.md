@@ -16,3 +16,17 @@ related stories in industry media:
 
 related stories in local/regional media:
 
+## Reducing dependence on the car as primary mode of transport
+The challenge:
+* lots of congestion
+* poor air quality 
+* increasing road capacity not viable
+* other modes of transport don't yet have sufficient capacity / interest  to provide viable alternatives
+* need to improve inter-connectivity between transport modes: parking, bike hire and public transport at rail stations
+
+## Road condition
+The challenge:
+* many years of less than sufficient funds
+* funding sources disparate, ring-fenced, and prioritising new shemes, not maintenance 
+* 98% of journeys begin and end on local roads
+* local road network serves society, but we don't yet recognise and quantify how
