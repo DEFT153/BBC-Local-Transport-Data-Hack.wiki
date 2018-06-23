@@ -20,4 +20,6 @@ For the hack on 28 June, we have technical support available for a selection of 
 * Birmingham in Real Time
 * Birmingham bus journey planner
 
-There is also more general transport expertise available, who will be able to assist with nvaigating other data platforms
+There is also more general transport expertise available, who will be able to assist with nvaigating other data platforms.  
+
+[Transport Challenges](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Transport-challenges) are some of the key areas facing transport professionals, which could benefit from deeper and more informed analysis and storytelling
