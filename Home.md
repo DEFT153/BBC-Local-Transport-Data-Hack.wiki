@@ -1,4 +1,3 @@
-Welcome to the BBC-Local-Transport-Data-Hack wiki!
 # BBC-Local-Transport-Data-Hack
 ## Data Platforms and technical support available: 
 ### National coverage
