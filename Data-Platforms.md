@@ -34,7 +34,7 @@ Resource location: http://www.crashmap.co.uk/
 **oneTransport**
 real time local traffic data, including congestion, parking, and road sign messages
 
-API and resourece location: https://onetransport.io 
+API and resource location: https://onetransport.io 
 
 **OpenDataSoft**
 
@@ -43,8 +43,23 @@ OpenDataBristol: https://opendata.bristol.gov.uk/pages/homepage/
 West Midlands Data Discovery Centre: https://datadiscoverycenter.opendatasoft.com/pages/homepage/
 
 
-### Regional services 
-Transport for West Midlands (TfWM) API (all public transport related data including stops, times, fares, swift card, etc) Glyn Simpson. https://api-portal.tfwm.org.uk
-### Local R+D platforms supported by TfWM and Birmingham City Council
-Birmingham Bus Journey Times (bus time reliability), Tom Forth: http://www.realjourneytime.co.uk/
-Birmingham in Real Time (traffic congestion), Alan Dolhasz: http://birt.ddns.net/
+# Regional services 
+## Public Transport
+**Transport for West Midlands (TfWM) API** 
+all public transport related data including stops, times, fares, swift card, etc) Glyn Simpson. 
+
+API location: https://api-portal.tfwm.org.uk
+
+# Local R+D platforms supported by TfWM and Birmingham City Council
+## Public Transport
+**Birmingham Bus Journey Times** 
+bus time reliability:
+
+Resource location: http://www.realjourneytime.co.uk/
+
+## Counting, measuring and monitoring traffic speed, density and flow (vehicles, cyclists, pedestrians, assisted users)
+**Birmingham in Real Time** 
+traffic congestion  
+
+API location: http://birt.ddns.net/
+
