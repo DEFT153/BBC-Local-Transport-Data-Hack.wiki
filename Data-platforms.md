@@ -38,6 +38,10 @@ Real time local traffic data, including congestion, parking, and road sign messa
 
 API and resource location: https://onetransport.io 
 
+Beginners guide: https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/blob/master/onetransport-beginners-guide.pdf  
+
+Birmingham data guide: https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/blob/master/onetransport-user-guide-birmingham-data.pdf  
+
 ## Data publishing and sharing platforms  
 ### OpenDataSoft 
 Data publishing and sharing platform that makes data explorable and reusable via APIs
