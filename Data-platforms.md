@@ -42,6 +42,8 @@ Beginners guide: https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/blob/m
 
 Birmingham data guide: https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/blob/master/onetransport-user-guide-birmingham-data.pdf  
 
+Presentation: https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/blob/master/one-transport-presentation-for-bbc-hack.pptx  
+
 ## Data publishing and sharing platforms  
 ### OpenDataSoft 
 Data publishing and sharing platform that makes data explorable and reusable via APIs
