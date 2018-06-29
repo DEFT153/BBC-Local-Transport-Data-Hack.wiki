@@ -66,6 +66,7 @@ API location: https://api-portal.tfwm.org.uk
 Bus time reliability
 
 Resource location: http://www.realjourneytime.co.uk/
+Presentation: https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/blob/master/TfWM_2018_06_28_Presentation_RealJourneyTimes_BBCHackday.pptx
 
 ## [Counting, measuring and monitoring traffic speed, density and flow (vehicles, cyclists, pedestrians, assisted users)](https://github.com/DEFT153/BBC-Local-Transport-Data-Hack/wiki/Data-sources#counting-measuring-and-monitoring-traffic-speed-density-and-flow-vehicles-cyclists-pedestrians-assisted-users)
 ### Birmingham in Real Time  
